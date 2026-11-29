@@ -1,0 +1,45 @@
+# Android Studio and Gradle
+.gradle/
+.idea/
+.kotlin/
+local.properties
+*.iml
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+hs_err_pid*
+replay_pid*
+.DS_Store
+
+# Local Firebase configuration
+/google-services.json
+/app/google-services.json
+/firebase-debug.log
+.firebase/
+
+# Signing credentials and private keys
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.p8
+*.key
+secrets.properties
+**/secrets.properties
+secrets/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local debug tokens
+*app-check-debug-token*
+*debug-token*
