@@ -41,12 +41,20 @@ Based on the project hierarchy (`itenaire-mosquee-web [VisiteMosquee]`):
     - [`app/src/main/java/com/khadija/visitemosquee/VisiteMosqueeApplication.kt`](app/src/main/java/com/khadija/visitemosquee/VisiteMosqueeApplication.kt) — Application class.
     - [`app/src/main/res/`](app/src/main/res/) — Adaptive launcher icons (`mipmap`) and resources.
 
-## Setup & Running the Project
+## Quick Install (Android)
+
+1. Go to the [Releases](https://github.com/Khadijabm/Mosque-visit-android/releases) page.
+2. Download the latest `MosqueVisit-v1.0.apk` file on your Android phone.
+3. Open it and allow installation from unknown sources if prompted.
+4. Launch the app.
+
+## Build from Source
+
 1. Open the project in **Android Studio**.
-2. Place your Firebase `google-services.json` file inside `app/` (keep private credentials or sensitive files out of public commits if needed).
-3. Sync Gradle (`build.gradle.kts` / `app/build.gradle.kts`).
-4. Ensure Cloud Firestore (`visite-mosquee`) is set up in your Firebase project, and keep App Check enforcement non-enforced during testing or standalone APK distribution if external builds would otherwise be blocked.
-5. Run on a connected Android device or emulator (uninstall prior builds if refreshing the launcher icon), or build an APK via **Build > Generate Signed App Bundle / APK...**.
+2. Place your Firebase `google-services.json` file inside `app/`.
+3. Sync Gradle.
+4. Make sure Cloud Firestore (`visite-mosquee`) is set up in your Firebase project.
+5. Run on a connected Android device or emulator.
 
 ## License
 This project is licensed under the **Apache License, Version 2.0** — see the [`LICENSE`](LICENSE) file for details.
